@@ -1,7 +1,0 @@
-<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction" access="global" >
-    
-	<aura:attribute name="var1" type="string" default="Test Value"></aura:attribute>
-    
-    <h1>Component Attribute Value is = {!v.var1}</h1>
-    <br/>
-</aura:component>

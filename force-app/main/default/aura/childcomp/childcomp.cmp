@@ -1,9 +1,0 @@
-<aura:component >
-    
-    <aura:attribute name="child" type="String"></aura:attribute>
-    
-    childaura : {!v.child}
-    <br/><br/>
-    <lightning:button label="Child Attribute" onclick="{!c.childupdate}"></lightning:button>
-	
-</aura:component>

@@ -1,9 +1,0 @@
-<template>
-    <lightning-card title="GCS File Integration">
-        <lightning-input type="file" label="Upload File" onchange={handleFileChange}></lightning-input>
-        <lightning-button label="Upload" onclick={uploadFile}></lightning-button>
-        <lightning-input label="File Name to Download" value={downloadFileName} onchange={handleDownloadChange}></lightning-input>
-        <lightning-button label="Download" onclick={downloadFile}></lightning-button>
-        <p>{statusMessage}</p>
-    </lightning-card>
-</template>
