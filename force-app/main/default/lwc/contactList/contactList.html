@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Contact Lsit">
+        <ul class="slds-m-around_large">
+            <template if:true={contacts.data}>
+                <template for:each={contacts.data} for:item="con">
+                    <li key={con.Id}>
+                        {con.FirstName} -- {con.LastName}
+                    </li>
+                </template>
+            </template>
+        </ul>
+    </lightning-card>
+</template>

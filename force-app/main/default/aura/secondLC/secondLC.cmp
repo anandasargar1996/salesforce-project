@@ -1,0 +1,17 @@
+<aura:component >
+    <aura:attribute name="Message" type="String" default="Test Value1"/>
+    
+    <aura:attribute name="Message2" type="String" default="Test Value2"></aura:attribute>
+    
+    Hello : {!v.Message}
+
+    <br/><br></br>
+    <lightning:button label="ClickMe" onclick="{!c.handleClick}"></lightning:button>
+    
+    <hr></hr>
+    <br></br>
+    Hello : {!v.Message2}
+    <br/><br/>
+    <lightning:button label="ClickMe1" onclick="{!c.handleClick}"></lightning:button>
+    
+</aura:component>

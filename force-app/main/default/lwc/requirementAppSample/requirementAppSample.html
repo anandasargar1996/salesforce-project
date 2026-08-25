@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Requirement App Sample" icon-name="standard:task">
+        <div class="slds-p-horizontal_medium slds-p-vertical_small">
+            <p class="slds-text-title_bold">Current Requirements</p>
+            <ul class="slds-list_dotted slds-m-top_x-small">
+                <template for:each={requirements} for:item="item">
+                    <li key={item.id} >{item.name}</li>
+                </template>
+            </ul>
+        </div>
+    </lightning-card>
+</template>
